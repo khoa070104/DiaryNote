@@ -1,0 +1,26 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.khoana.asmprm">
+
+    <application
+        android:allowBackup="true"
+        android:label="Personal Diary"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Asmprm">
+        <activity
+            android:name="com.khoana.asmprm.ui.SettingsActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.khoana.asmprm.ui.AddEditActivity"
+            android:exported="false"
+            android:windowSoftInputMode="stateHidden|adjustResize" />
+        <activity
+            android:name="com.khoana.asmprm.ui.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
